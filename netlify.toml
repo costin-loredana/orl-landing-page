@@ -1,0 +1,4 @@
+[build]
+  base = "orl-landing-page"
+  command = "npm run build"
+  publish = "orl-landing-page/dist"
